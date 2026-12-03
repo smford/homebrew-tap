@@ -47,7 +47,7 @@ brew install --cask smford/tap/<cask>
 | [`cidr-calculator`](#cidr-calculator) | Convert IP ranges into minimal CIDR blocks with subnet intelligence | `1.0.0` | `MIT` | macOS (Apple Silicon & Intel), Linux (ARM64 & x86_64) | `brew install smford/tap/cidr-calculator` |
 | [`delim`](#delim) | Creates a visual line to aid in reading terminal screens | `0.2.0` | `MIT` | macOS (Apple Silicon & Intel), Linux (ARM64 & x86_64) | `brew install smford/tap/delim` |
 | [`domain-doctor`](#domain-doctor) | Comprehensive domain health, DNS diagnostic, and TLS autopsy CLI tool | `0.2.0` | `MIT` | macOS (Apple Silicon & Intel), Linux (ARM64 & x86_64) | `brew install smford/tap/domain-doctor` |
-| [`gh-stats`](#gh-stats) | SRE & developer reliability statistics for GitHub PRs and repositories | `0.11.3` | `MIT` | macOS (Apple Silicon & Intel), Linux (ARM64 & x86_64) | `brew install smford/tap/gh-stats` |
+| [`gh-stats`](#gh-stats) | SRE & developer reliability statistics for GitHub PRs and repositories | `0.11.4` | `MIT` | macOS (Apple Silicon & Intel), Linux (ARM64 & x86_64) | `brew install smford/tap/gh-stats` |
 | [`gha-local-lint`](#gha-local-lint) | Offline GitHub Actions Expression Evaluator, Matrix Expander, & Pipeline Simulator | `0.5.0` | `MIT` | macOS (Apple Silicon & Intel), Linux (ARM64 & x86_64) | `brew install smford/tap/gha-local-lint` |
 | [`iam-shrink`](#iam-shrink) | Local-to-Least-Privilege AWS IAM Policy Generator | `0.6.0` | `MIT` | macOS (Apple Silicon & Intel), Linux (ARM64 & x86_64) | `brew install smford/tap/iam-shrink` |
 | [`imds-canary`](#imds-canary) | eBPF AWS IMDS Canary & Process Attribution Daemon | `0.1.0` | `MIT` | macOS (Apple Silicon & Intel), Linux (ARM64 & x86_64) | `brew install smford/tap/imds-canary` |
@@ -304,7 +304,7 @@ brew upgrade domain-doctor    # Upgrade to the latest version
 
 **Description:** SRE & developer reliability statistics for GitHub PRs and repositories  
 **Homepage:** [https://github.com/smford/gh-stats](https://github.com/smford/gh-stats)  
-**Version:** `0.11.3`  
+**Version:** `0.11.4`  
 **License:** `MIT`  
 **Source:** [`Formula/gh-stats.rb`](Formula/gh-stats.rb)  
 
@@ -317,10 +317,10 @@ brew install smford/tap/gh-stats
 
 | OS / Architecture | Binary Package | SHA-256 Checksum |
 | :--- | :--- | :--- |
-| macOS (Apple Silicon (ARM64)) | [`gh-stats_0.11.3_darwin_arm64.tar.gz`](https://github.com/smford/gh-stats/releases/download/v0.11.3/gh-stats_0.11.3_darwin_arm64.tar.gz) | `800fba8b36b326ab...` |
-| macOS (Intel (x86_64)) | [`gh-stats_0.11.3_darwin_amd64.tar.gz`](https://github.com/smford/gh-stats/releases/download/v0.11.3/gh-stats_0.11.3_darwin_amd64.tar.gz) | `3d7659e5869a56fb...` |
-| Linux (ARM64) | [`gh-stats_0.11.3_linux_arm64.tar.gz`](https://github.com/smford/gh-stats/releases/download/v0.11.3/gh-stats_0.11.3_linux_arm64.tar.gz) | `c1209760d64fdc24...` |
-| Linux (x86_64) | [`gh-stats_0.11.3_linux_amd64.tar.gz`](https://github.com/smford/gh-stats/releases/download/v0.11.3/gh-stats_0.11.3_linux_amd64.tar.gz) | `b7346f15c6ce6f0f...` |
+| macOS (Apple Silicon (ARM64)) | [`gh-stats_0.11.4_darwin_arm64.tar.gz`](https://github.com/smford/gh-stats/releases/download/v0.11.4/gh-stats_0.11.4_darwin_arm64.tar.gz) | `112cd5c459b1e219...` |
+| macOS (Intel (x86_64)) | [`gh-stats_0.11.4_darwin_amd64.tar.gz`](https://github.com/smford/gh-stats/releases/download/v0.11.4/gh-stats_0.11.4_darwin_amd64.tar.gz) | `481d6ebc0880c981...` |
+| Linux (ARM64) | [`gh-stats_0.11.4_linux_arm64.tar.gz`](https://github.com/smford/gh-stats/releases/download/v0.11.4/gh-stats_0.11.4_linux_arm64.tar.gz) | `5f683b9ebec74308...` |
+| Linux (x86_64) | [`gh-stats_0.11.4_linux_amd64.tar.gz`](https://github.com/smford/gh-stats/releases/download/v0.11.4/gh-stats_0.11.4_linux_amd64.tar.gz) | `9d30b00d462780d4...` |
 
 **Installed Binaries:** `gh-stats`  
 
@@ -861,4 +861,4 @@ This repository uses **GitHub Actions** to automatically update documentation wh
 - Builds and deploys the static GitHub Page to [https://smford.github.io/homebrew-tap/](https://smford.github.io/homebrew-tap/)
 
 ---
-<sub>Documentation automatically generated on `2026-11-24 01:54:53 UTC`.</sub>
+<sub>Documentation automatically generated on `2026-12-03 22:01:20 UTC`.</sub>
