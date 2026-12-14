@@ -93,10 +93,10 @@ brew install smford/tap/aws-cost-report
 
 | OS / Architecture | Binary Package | SHA-256 Checksum |
 | :--- | :--- | :--- |
-| macOS (Apple Silicon (ARM64)) | [`aws-cost-report_0.15.6_darwin_arm64.tar.gz`](https://github.com/smford/aws-cost-report/releases/download/v0.15.6/aws-cost-report_0.15.6_darwin_arm64.tar.gz) | `f4ce20875259c6ed...` |
-| macOS (Intel (x86_64)) | [`aws-cost-report_0.15.6_darwin_amd64.tar.gz`](https://github.com/smford/aws-cost-report/releases/download/v0.15.6/aws-cost-report_0.15.6_darwin_amd64.tar.gz) | `65ceb2936dabfd2c...` |
-| Linux (ARM64) | [`aws-cost-report_0.15.6_linux_arm64.tar.gz`](https://github.com/smford/aws-cost-report/releases/download/v0.15.6/aws-cost-report_0.15.6_linux_arm64.tar.gz) | `5fbd7aa5daef3b04...` |
-| Linux (x86_64) | [`aws-cost-report_0.15.6_linux_amd64.tar.gz`](https://github.com/smford/aws-cost-report/releases/download/v0.15.6/aws-cost-report_0.15.6_linux_amd64.tar.gz) | `e08c43aa8118bb9a...` |
+| macOS (Apple Silicon (ARM64)) | [`aws-cost-report_0.15.7_darwin_arm64.tar.gz`](https://github.com/smford/aws-cost-report/releases/download/v0.15.7/aws-cost-report_0.15.7_darwin_arm64.tar.gz) | `c7db30e716feb6b2...` |
+| macOS (Intel (x86_64)) | [`aws-cost-report_0.15.7_darwin_amd64.tar.gz`](https://github.com/smford/aws-cost-report/releases/download/v0.15.7/aws-cost-report_0.15.7_darwin_amd64.tar.gz) | `f9a57e3d5e7eb474...` |
+| Linux (ARM64) | [`aws-cost-report_0.15.7_linux_arm64.tar.gz`](https://github.com/smford/aws-cost-report/releases/download/v0.15.7/aws-cost-report_0.15.7_linux_arm64.tar.gz) | `39b2cd69f7c89106...` |
+| Linux (x86_64) | [`aws-cost-report_0.15.7_linux_amd64.tar.gz`](https://github.com/smford/aws-cost-report/releases/download/v0.15.7/aws-cost-report_0.15.7_linux_amd64.tar.gz) | `66ae2981b36a3c40...` |
 
 **Installed Binaries:** `aws-cost-report`  
 
@@ -861,4 +861,4 @@ This repository uses **GitHub Actions** to automatically update documentation wh
 - Builds and deploys the static GitHub Page to [https://smford.github.io/homebrew-tap/](https://smford.github.io/homebrew-tap/)
 
 ---
-<sub>Documentation automatically generated on `2026-12-14 18:38:50 UTC`.</sub>
+<sub>Documentation automatically generated on `2026-12-14 18:42:09 UTC`.</sub>
