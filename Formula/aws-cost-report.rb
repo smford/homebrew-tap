@@ -9,23 +9,23 @@ class AwsCostReport < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/smford/aws-cost-report/releases/download/v0.15.4/aws-cost-report_0.15.4_darwin_arm64.tar.gz"
-      sha256 "b89d356b6f232ee32d9f7d084eef7aef266b330ec03d1743ae56b50a1ae7a1f0"
+      url "https://github.com/smford/aws-cost-report/releases/download/v0.15.5/aws-cost-report_0.15.5_darwin_arm64.tar.gz"
+      sha256 "8beabf79078a513a05353f6575e6373bf90b68d6d037f9387d352df4f26f9afb"
     end
     on_intel do
-      url "https://github.com/smford/aws-cost-report/releases/download/v0.15.4/aws-cost-report_0.15.4_darwin_amd64.tar.gz"
-      sha256 "abf3276bf49493525a9eed178e76bd4b6a58107ab59a67a2e5ffbc1b4101ad86"
+      url "https://github.com/smford/aws-cost-report/releases/download/v0.15.5/aws-cost-report_0.15.5_darwin_amd64.tar.gz"
+      sha256 "69a011d9029b02342ab9e216941eed3abbaf56feb5c28cd44bdb010c28722f4f"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/smford/aws-cost-report/releases/download/v0.15.4/aws-cost-report_0.15.4_linux_arm64.tar.gz"
-      sha256 "e334855db08c80b60dbcb4101dc540eba92bb551a27961bf0feeef3ca7cce25e"
+      url "https://github.com/smford/aws-cost-report/releases/download/v0.15.5/aws-cost-report_0.15.5_linux_arm64.tar.gz"
+      sha256 "4f136cc6a9063a4047eca156f03daa2d2ba77f0be219aef9a58f59e24ac832b4"
     end
     on_intel do
-      url "https://github.com/smford/aws-cost-report/releases/download/v0.15.4/aws-cost-report_0.15.4_linux_amd64.tar.gz"
-      sha256 "2043a04d241242993da0d4fa39ca0e1c446a3eb82f63793c6eb5f0975aad4e38"
+      url "https://github.com/smford/aws-cost-report/releases/download/v0.15.5/aws-cost-report_0.15.5_linux_amd64.tar.gz"
+      sha256 "ae32dcd8ed7110c361f3043418aae009b1a03d6128d64b7cf4231457bdb8f049"
     end
   end
 
